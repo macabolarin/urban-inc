@@ -1,0 +1,65 @@
+body{
+    background-color: white;
+}
+h2{
+    background-color: gold;
+    color: grey;
+    font-size: 35px;
+}
+h3{
+    color: grey;
+}
+ul,li,a{
+    background-color: gold;
+    color: grey;
+    width: 100px;
+    text-decoration: none;
+    display: inline;
+    border-radius: 5px;
+    height: 20%;
+    margin: 5px;
+}
+.box{
+    background-color: gold;
+    color: grey;
+}
+nav{
+    background-color: grey;
+    color: gold;
+    margin: 5px;
+    width: 95%;
+    height: 20%;
+    border-radius: 15px;
+    text-align:left;
+    padding: 1%;
+    font-size: 30px;
+}
+img{
+    height: 380px;
+    width: 1350px;
+    border-radius: 5%;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20;
+}
+.box{
+    text-align: center;
+    color: white;
+    margin: 1px;
+    padding: 0.5%;
+    border-radius: 20px;
+}
+p{
+    background-color: grey;
+    color: gold;
+    margin: 20px;
+    font-size: 28px;
+}
+select{
+    background-color: gold;
+    color: grey;
+    border-radius: 3px;
+    border-color: gold;
+}
